@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shapla | My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f1ff;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #7b2ff7, #c471ed);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #5e35b1;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd6ff;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .profile {
+            text-align: center;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #ddd;
+        }
+
+        .profile img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #a66cff;
+            margin-bottom: 15px;
+        }
+
+        section {
+            background: white;
+            margin: 25px 0;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #e0d5f5;
+        }
+
+        h2 {
+            color: #7b2ff7;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        footer {
+            background: #5e35b1;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Shapla</h1>
+        <p>My Personal Website</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="profile">
+            <img src="profile.jpg" alt="My Profile Picture">
+            <h2>Hello! I'm Afia Tabassum Mimi</h2>
+            <p>A student from Bangladesh with big dreams and a passion for learning.</p>
+        </div>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a friendly, responsible, and motivated person.
+                I love exploring new things, meeting people, learning
+                languages, and discovering different cultures.
+                I always try to improve myself and achieve my dreams.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul>
+                <li>SSC 2026 – Tentulia D.B. High School</li>
+                <li>Science Group</li>
+                <li>Currently studying in Class 11 at Rajshahi Cantonment Public School & College.</li>
+            </ul>
+        </section>
+
+        <section id="interests">
+            <h2>My Interests</h2>
+            <ul>
+                <li>Learning German and English</li>
+                <li>Drawing and creativity</li>
+                <li>Public speaking</li>
+                <li>Science and technology</li>
+                <li>Exploring new cultures</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Email: your-email@example.com</p>
+            <p>Country: Bangladesh</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Shapla | All Rights Reserved</p>
+        <p>Designed with love by Mimi ❤️</p>
+    </footer>
+
+</body>
+</html>
